@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "realpico(e-easyedapro") (type "KiCad") (uri "${KIPRJMOD}/realpico(e-easyedapro.kicad_sym") (options "") (descr ""))
+)
